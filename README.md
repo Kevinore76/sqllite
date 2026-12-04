@@ -1,6 +1,6 @@
 # inventario_app
 
-A new Flutter project.
+los comandos para ejecutarlo en Chrome: flutter pub get y flutter run -d chrome --web-port 5000.
 
 ## Getting Started
 
