@@ -1,0 +1,30 @@
+name: inventario_app
+description: "App de inventario con Flutter y SQLite (productos y proveedores)."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.13.7
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # Base de datos local SQLite (Android / iOS)
+  sqflite: ^2.4.2
+  # Para armar la ruta del archivo de la base de datos
+  path: ^1.9.1
+  sqflite_common_ffi_web: ^1.3.1
+  # (Para Chrome se agrega con: flutter pub add sqflite_common_ffi_web)
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
